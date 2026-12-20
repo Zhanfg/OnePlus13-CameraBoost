@@ -76,5 +76,5 @@ Every feature moves through:
 
 ## Clean-room / license boundary
 
-Original CameraBoost code is MIT licensed. Third-party projects referenced by research
+Original CameraBoost code is MITNC-1.0 licensed. Third-party projects referenced by research
 notes retain their own licenses. No proprietary OPPO/OnePlus camera blobs are redistributed.
